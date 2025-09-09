@@ -1,11 +1,10 @@
-import { StyleSheet, Text, View } from "react-native";
-import CustomButton  from "../components/CustomButton";
+import { StyleSheet, View } from "react-native";
+import CustomButton from "../components/CustomButton";
 
 export default function Index() {
   return (
     <View style= {styles.container} >
-      <Text style={styles.title}>Hi</Text>
-      <CustomButton></CustomButton>
+      <CustomButton buttonText='Click me'></CustomButton>
     </View>
   );
 }
